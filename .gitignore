@@ -1,0 +1,53 @@
+# Variables d'environnement et secrets
+.env
+.env.*
+*.env
+
+# Clés et credentials
+credentials.json
+service-account*.json
+*-credentials.json
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Systèmes d'exploitation
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Docker
+.dockerignore
+
+# dbt
+dbt_packages/
+dbt_modules/
+target/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
